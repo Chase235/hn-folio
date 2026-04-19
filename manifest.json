@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "HN Folio",
+  "version": "0.2.0",
+  "description": "A terminal-chic Hacker News reader. Sidebar + canvas layout with dark mode.",
+  "content_scripts": [
+    {
+      "matches": ["https://news.ycombinator.com/*"],
+      "css": ["content.css"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ],
+  "host_permissions": [
+    "https://hacker-news.firebaseio.com/*"
+  ]
+}
